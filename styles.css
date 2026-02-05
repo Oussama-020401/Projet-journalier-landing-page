@@ -1,0 +1,348 @@
+/* ========================================
+  VARIABLES CSS - Couleurs et thème
+  ======================================== */
+:root {
+   /* Couleurs principales */
+   --primary: #0A0A0A;
+   --white: #FFFFFF;
+   --accent: #FF4438;
+   --gray: #666666;
+   --bg-light: #F5F5F5;
+   --bg-dark: #1A1A1A;
+}
+/* ========================================
+  RESET ET BASE
+  ======================================== */
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+body {
+   font-family: 'Work Sans', sans-serif;
+   color: #1A1A1A;
+   line-height: 1.6;
+   background-color: var(--bg-light);
+}
+.container {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 0 2rem;
+}
+/* ========================================
+  TYPOGRAPHIE - Hiérarchie H1, H2, H3
+  ======================================== */
+/* H1 - Titres principaux */
+h1 {
+   font-family: 'Archivo Black', sans-serif;
+   font-size: clamp(3rem, 8vw, 7rem);
+   line-height: 0.95;
+   text-transform: uppercase;
+}
+/* H2 - Titres de sections */
+h2 {
+   font-family: 'Archivo Black', sans-serif;
+   font-size: clamp(2.5rem, 5vw, 4.5rem);
+   line-height: 1.1;
+}
+/* H3 - Sous-titres */
+h3 {
+   font-size: clamp(1.8rem, 3vw, 3rem);
+   font-weight: 700;
+}
+h4 {
+   font-size: 1.5rem;
+   font-weight: 700;
+}
+
+/* ========================================
+  SECTION HERO - Bannière principale
+  ======================================== */
+.hero {
+   min-height: 100vh;
+   display: flex;
+   align-items: left;
+   padding: 4rem 0;
+   position: relative;
+   overflow: hidden;
+}
+.hero-1 {
+   display: flex;
+   align-items: left;
+   gap: 4rem;
+}
+.hero-2 {
+   display: flex;
+   align-items: left;
+   gap: 4rem;
+}
+.hero > div {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 0 2rem;
+   width: 100%;
+}
+/* ========================================
+  IMAGES - Gestion des images
+  ======================================== */
+.images {
+   flex: 1;
+   text-align: left;
+}
+.images img {
+   max-width: 500px;
+   width: 100%;
+   height: auto;
+   transform: rotate(-15deg);
+   filter: drop-shadow(20px 20px 60px rgba(0, 0, 0, 0.2));
+   transition: transform 0.4s ease;
+}
+.images img:hover {
+   transform: rotate(-12deg) scale(1.05);
+}
+/* ========================================
+  BOUTONS - CTA avec effets de survol
+  ======================================== */
+.btn-1 {
+   display: inline-block;
+   background-color: var(--primary);
+   color: var(--white);
+   padding: 1.2rem 3rem;
+   text-decoration: none;
+   font-weight: 700;
+   letter-spacing: 0.1em;
+   text-transform: uppercase;
+   font-size: 0.9rem;
+   border: none;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   margin-top: 2rem;
+}
+/* Effet de survol pour bouton principal */
+.btn-1:hover {
+   background-color: var(--accent);
+   transform: translateY(-2px);
+   box-shadow: 0 10px 30px rgba(255, 68, 56, 0.3);
+}
+/* ========================================
+  SECTION DIV DOUBLE - Collections
+  ======================================== */
+.div_double {
+   padding: 6rem 0;
+   background-color: var(--white);
+    display: flex;
+    gap: 30px;
+    margin: 20px;
+}
+.div_double > div {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 0 2rem;
+   display: flex;
+   gap: 2rem;
+}
+/* ========================================
+  CARTES WOMEN ET MEN - Flexbox
+  ======================================== */
+
+.women{
+    font-size: 25px;
+    background-color: black;
+    color: white;
+    padding: 35px 0 0 35px;
+    border: 10px;
+    width: 100%;
+    height: 100px;
+    border-radius: 15px;
+    height: 150px;
+ 
+}
+/* ========================================
+  FEATURES GRID - 3 COLONES
+  ======================================== */
+
+.features-grid {
+   padding: 6rem 0;
+   background-color: var(--white);
+}
+/* Container principal qui contient les 3 colonnes */
+.features-grid > div {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 0 2rem;
+   display: flex;
+   flex-direction: row; 
+   gap: 3rem;
+   justify-content: space-between;
+   align-items: flex-start;
+   display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    width: 100%;
+    padding: 40px;
+}
+/* Article feature - chaque colonne (1/3) */
+.feature {
+   flex: 1; /* Chaque élément prend 1/3 de l'espace */
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+/* Image/icône en haut de chaque colonne */
+.feat-media {
+   width: 100%;
+   margin-bottom: 1.5rem;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   transition: all 0.3s ease;
+}
+.feature:hover .feat-media {
+   transform: rotate(10deg) scale(1.1);
+}
+.feat-media img {
+   width: 100%;
+   height: auto;
+   object-fit: contain;
+}
+/* Titre de chaque colonne */
+.feature h4,
+.feature h5,
+.feature h6 {
+   margin-bottom: 1rem;
+   font-size: 1.5rem;
+   color: var(--primary);
+}
+/* Texte de description */
+.feature p {
+   color: var(--gray);
+   font-size: 0.95rem;
+   line-height: 1.6;
+}
+
+/* ========================================
+  SECTION HERO-2 - Section finale
+  ======================================== */
+.hero-2 {
+   padding: 6rem 0;
+}
+.hero-1 > div {
+   max-width: 1400px;
+   margin: 0 auto;
+   padding: 0 2rem;
+   display: flex;
+   align-items: right;
+   gap: 4rem;
+}
+.hero-2 .hero {
+   flex: 1;
+   min-height: auto;
+   background: none;
+   padding: 0;
+}
+.hero-2 .images {
+   flex: 1;
+}
+.hero-2 .images img {
+   transform: rotate(12deg);
+   filter: drop-shadow(-20px 20px 60px rgba(0, 0, 0, 0.15));
+   align-items: right;
+}
+.hero-2 .images img:hover {
+   transform: rotate(8deg) scale(1.08);
+   align-items: right;
+}
+.hero-2 h1 {
+   margin-bottom: 1rem;
+}
+.hero-2 p {
+   font-size: 1.2rem;
+   color: var(--gray);
+   margin-bottom: 2rem;
+}
+.hero-generale{
+   padding-left: 2rem;
+   display: flex; /*activer flex box*/
+   justify-content: space-between;
+}
+.hero-ver{
+   display: flow;
+   align-items: center;
+;
+}
+.hero-footer{
+   display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+}
+/* ========================================
+  RESPONSIVE DESIGN - Mobile First
+  ======================================== */
+/* Tablettes */
+@media (max-width: 1024px) {
+   .hero-1 {
+       flex-direction: column;
+       text-align: center;
+   }
+   .div_double > div {
+       flex-direction: column;
+       gap: 3 rem;
+   }
+   .features-grid > div {
+       flex-direction: column;
+   }
+   .hero-2 > div {
+       flex-direction: column;
+       text-align: center;
+   }
+   .hero-ver  {
+       max-width: 512px;
+   }
+
+}
+/* Smartphones */
+@media (max-width: 768px) {
+   .container, .hero > div, .div_double > div, .features-grid > div, .hero-2 > div {
+       padding: 0 1rem;
+   }
+   .hero {
+       min-height: auto;
+       padding: 3rem 0;
+   }
+   .women, .men {
+       min-height: 300px;
+       padding: 3rem 2rem;
+   }
+   .images img {
+       max-width: 350px;
+   }
+   .hero-ver  {
+       max-width: 350px;
+   }
+}
+/* Très petits écrans */
+@media (max-width: 480px) {
+   h1 {
+       font-size: 2.5rem;
+   }
+   h2 {
+       font-size: 2rem;
+   }
+   h3 {
+       font-size: 1.5rem;
+   }
+   .btn-1 {
+       padding: 1rem 2rem;
+       font-size: 0.8rem;
+   }
+   .images img {
+       max-width: 280px;
+   }
+   .hero-ver  {
+       max-width: 280px;
+   }
+}
+
